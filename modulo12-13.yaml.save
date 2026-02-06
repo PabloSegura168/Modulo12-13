@@ -1,0 +1,11 @@
+version: '3.1'
+services:
+  db:
+    image: pstgres
+    container_name: db
+    restart: always
+    enviroment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+    
